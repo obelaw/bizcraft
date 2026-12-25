@@ -1,0 +1,13 @@
+{
+  "name": "bizcraft",
+  "displayName": "BizCraft",
+  "version": "0.3.0",
+  "description": "Agent-native business operations skill suite: Accounting, Sales, Inventory, Procurement, CRM, and ERP Domain Modeling with deterministic CLI checks and shared company memory.",
+  "skills": [
+    "./bizcraft",
+    "./accounting-management",
+    "./sales-management",
+    "./inventory-management",
+    "./procurement-management"
+  ]
+}
