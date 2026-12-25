@@ -1,0 +1,26 @@
+name: BizCraft CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Lint BizCraft Skill Suite
+        run: python bizcraft/scripts/bizcraft-cli.py suite-check --json
+      - name: Run Accounting CLI Unit Tests
+        run: python accounting-management/scripts/test_accounting_cli.py -v
+      - name: Run Sales CLI Unit Tests
+        run: python sales-management/scripts/test_sales_cli.py -v
+      - name: Run Inventory CLI Unit Tests
+        run: python inventory-management/scripts/test_inventory_cli.py -v
+      - name: Run Procurement CLI Unit Tests
+        run: python procurement-management/scripts/test_procurement_cli.py -v
