@@ -637,6 +637,10 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def main() -> int:
+    # Windows pipes default to a legacy code page, which breaks Arabic text and symbols in the output.
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
     parser = build_parser()
     args = parser.parse_args()
     if args.command == "doctor":

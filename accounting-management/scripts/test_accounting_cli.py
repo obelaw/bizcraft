@@ -97,6 +97,13 @@ class AccountingCliTests(unittest.TestCase):
             self.assertEqual(mem["profile"]["currency"], "EGP")
             self.assertIn("Always use perpetual weighted-average", mem["standing_rules"])
 
+    def test_arabic_output_is_utf8(self) -> None:
+        rule = "استخدم المتوسط المرجح دائمًا"
+        with tempfile.TemporaryDirectory() as tmp:
+            code, res = run_cli("memory", "add", rule, "--dir", tmp)
+            self.assertEqual(code, 0)
+            self.assertEqual(res["added_rule"], rule)
+
     def test_clean_journal_passes(self) -> None:
         code, res = run_cli("check", str(CORPUS_DIR / "clean-journal.csv"), "--period", "2026-03-01:2026-03-31")
         self.assertEqual(code, 0)
