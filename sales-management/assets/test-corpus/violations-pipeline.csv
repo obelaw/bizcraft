@@ -1,0 +1,3 @@
+deal_id,customer,deal_name,stage,probability,forecast_category,list_price,discount_pct,amount,unit_cost,close_date,days_in_stage,next_step,approved_by
+OPP-20,Gamma Co,Platform License,Discovery,20,Commit,10000.00,25.00,7500.00,6500.00,2026-02-01,60,,
+OPP-21,Gamma Co,Platform License,Proposal,50,Best Case,10000.00,0.00,10000.00,5000.00,2026-05-01,10,Review quote,

@@ -1,0 +1,4 @@
+tier_code,authority_role,authority_role_ar,min_discount_pct,max_discount_pct,min_gross_margin_pct,mandatory_give_get
+T1,Account Executive,مسؤول مبيعات,0.00,10.00,30.00,Standard payment terms (Net 30 or faster)
+T2,Sales Manager,مدير المبيعات,10.01,18.00,25.00,Annual upfront payment or 2-year commitment
+T3,VP Sales + Finance Controller,نائب الرئيس للمبيعات + المراقب المالي,18.01,30.00,20.00,Strategic multi-year volume contract + executive sign-off

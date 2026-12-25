@@ -1,0 +1,4 @@
+deal_id,customer,deal_name,stage,probability,forecast_category,list_price,discount_pct,amount,unit_cost,close_date,days_in_stage,next_step,approved_by,rep
+OPP-001,Nile Tech Co,ERP Annual Subscription,Negotiation,80,Commit,50000.00,8.00,46000.00,25000.00,2026-04-20,14,Final legal review with CFO,,Sara
+OPP-002,Delta Retail,POS Multi-Branch Rollout,Proposal,50,Best Case,30000.00,15.00,25500.00,16000.00,2026-05-10,10,ROI walkthrough with VP Ops,VP-Sales-Omar,Karim
+OPP-003,RedSea Logistics,Fleet Analytics Addon,Closed Won,100,Closed Won,20000.00,0.00,20000.00,8000.00,2026-03-28,0,Handed off to Onboarding & Accounting,,Sara
