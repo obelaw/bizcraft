@@ -1,0 +1,4 @@
+doa_tier,role_en,role_ar,min_amount,max_amount,required_quotes,notes
+DOA-1,Procurement Buyer,مسؤول مشتريات,0.00,1000.00,1,Catalog or repeat approved vendor only (requester != approver)
+DOA-2,Procurement / Ops Manager,مدير المشتريات / العمليات,1000.01,10000.00,3,Minimum 3 competitive RFQ bids or active framework contract
+DOA-3,CFO + Managing Director,المدير المالي + العضو المنتدب,10000.01,999999999.00,3,Formal tender + legal contract review + dual signature
