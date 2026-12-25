@@ -39,7 +39,6 @@ npx skills add obelaw/bizcraft --skill procurement-management
 bizcraft/
 ├── .claude-plugin/plugin.json       # Multi-skill plugin manifest
 ├── .github/workflows/ci.yml         # Automated suite linter & CLI unit tests
-├── site/index.html                  # Standalone landing page for bizcraft.obelaw.com
 ├── bizcraft/                        # Umbrella orchestrator + shared .bizcraft.json CLI
 ├── accounting-management/           # Financial & managerial accounting skill + CLI + presets
 ├── sales-management/                # Commercial & RevOps skill + CLI + presets
@@ -70,7 +69,7 @@ python procurement-management/scripts/test_procurement_cli.py -v
 
 ## نبذة بالعربية
 
-**BizCraft** هي منظومة مهارات مفتوحة المصدر من **Obelaw** لتحويل وكلاء البرمجة والذكاء الاصطناعي إلى مراقب مالي ومدير عمليات حتمي عبر إدارات **المحاسبة، المبيعات، المخزون، والمشتريات**، مع ذاكرة شركة مشتركة (`.bizcraft.json`) وفواحص آلية لملفات `.xlsx` و`.csv` وصفحة هبوط جاهزة للنطاق الفرعي [`site/index.html`](./site/index.html) (`bizcraft.obelaw.com`).
+**BizCraft** هي منظومة مهارات مفتوحة المصدر من **Obelaw** لتحويل وكلاء البرمجة والذكاء الاصطناعي إلى مراقب مالي ومدير عمليات حتمي عبر إدارات **المحاسبة، المبيعات، المخزون، والمشتريات**، مع ذاكرة شركة مشتركة (`.bizcraft.json`) وفواحص آلية لملفات `.xlsx` و`.csv`. الموقع: [bizcraft.obelaw.com](https://bizcraft.obelaw.com).
 
 ## License
 
