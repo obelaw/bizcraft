@@ -14,4 +14,4 @@ Every domain skill inside `bizcraft` (`accounting-management`, `sales-management
 5. **Presets & Test Corpus (`assets/presets/`, `assets/test-corpus/`)**:
    - Provide clean bilingual (Arabic/English) CSV/template presets and golden pass/fail test fixtures.
 6. **Zero Broken Links (`suite-check`)**:
-   - Run `python skills/bizcraft/scripts/bizcraft-cli.py suite-check --json` after adding or editing any skill; `error_count` must be `0`.
+   - Run `python bizcraft/scripts/bizcraft-cli.py suite-check --json` after adding or editing any skill; `error_count` must be `0`.
