@@ -8,15 +8,26 @@ Every domain skill combines **compact router instructions (`< 55` lines)**, **IF
 
 ## Quick Install
 
+Install with [`craft-skills`](https://github.com/komtcho/craft-skills), which locks each skill to an exact commit in `craft-skills.json`:
+
+```bash
+npx craft-skills add obelaw/bizcraft/bizcraft
+npx craft-skills add obelaw/bizcraft/accounting-management
+npx craft-skills add obelaw/bizcraft/sales-management
+npx craft-skills add obelaw/bizcraft/inventory-management
+npx craft-skills add obelaw/bizcraft/procurement-management
+```
+
+Always include the skill folder in the path: `obelaw/bizcraft` alone would install the whole repository as a single skill. Add `-a claude` (or `cursor`, `codex`, ...) to choose the agent, and run `npx craft-skills install` to restore the locked versions after cloning a project.
+
+Or install with `skills`:
+
 ```bash
 # Install the entire BizCraft suite
 npx skills add obelaw/bizcraft
 
 # Or install a single domain skill
 npx skills add obelaw/bizcraft --skill accounting-management
-npx skills add obelaw/bizcraft --skill sales-management
-npx skills add obelaw/bizcraft --skill inventory-management
-npx skills add obelaw/bizcraft --skill procurement-management
 ```
 
 ---
