@@ -1,0 +1,18 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local project / user memory files (never commit company secrets)
+.bizcraft.json
+.accounting-memory.json
+.env
+.env.*
+
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
