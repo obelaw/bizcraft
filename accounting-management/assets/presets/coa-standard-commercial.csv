@@ -1,0 +1,44 @@
+account_code,account_name,account_name_ar,category,normal_balance,is_leaf
+1000,Assets,الأصول,Asset,Debit,false
+1010,Cash and Banks,النقدية والبنوك,Asset,Debit,true
+1020,Petty Cash,العهدة والمصروفات النثرية,Asset,Debit,true
+1110,Accounts Receivable,العملاء (الذمم المدينة),Asset,Debit,true
+1120,Allowance for Doubtful Accounts,مخصص الديون المشكوك في تحصيلها,Contra-Asset,Credit,true
+1210,Merchandise Inventory,مخزون البضائع,Asset,Debit,true
+1310,Prepaid Expenses,المصروفات المدفوعة مقدماً,Asset,Debit,true
+1320,Input VAT Receivable,ضريبة القيمة المضافة مدخلات,Asset,Debit,true
+1330,Withholding Tax Receivable,ضريبة الخصم والتحصيل طرف الغير,Asset,Debit,true
+1510,Property Plant and Equipment,الأصول الثابتة,Asset,Debit,true
+1520,Accumulated Depreciation,مجمع إهلاك الأصول الثابتة,Contra-Asset,Credit,true
+2000,Liabilities,الالتزامات,Liability,Credit,false
+2010,Accounts Payable,الموردون (الذمم الدائنة),Liability,Credit,true
+2110,Accrued Expenses Payable,المصروفات المستحقة,Liability,Credit,true
+2120,Salaries and Wages Payable,رواتب وأجور مستحقة,Liability,Credit,true
+2210,Unearned Revenue / Customer Advances,إيرادات مقدمة / دفعات من العملاء,Liability,Credit,true
+2310,Output VAT Payable,ضريبة القيمة المضافة مخرجات,Liability,Credit,true
+2320,Withholding Tax Payable,ضريبة الخصم والتحصيل المستحقة,Liability,Credit,true
+2510,End of Service Benefits Provision,مخصص مكافأة نهاية الخدمة,Liability,Credit,true
+2610,Long-Term Loans,القروض طويلة الأجل,Liability,Credit,true
+3000,Equity,حقوق الملكية,Equity,Credit,false
+3010,Share Capital,رأس المال,Equity,Credit,true
+3110,Retained Earnings,الأرباح المحتجزة,Equity,Credit,true
+3210,Dividends / Drawings,التوزيعات / المسحوبات,Contra-Equity,Debit,true
+3500,Income Summary,ملخص الدخل,Equity-Closing,Credit,true
+4000,Revenues,الإيرادات,Revenue,Credit,false
+4110,Sales Revenue,إيرادات المبيعات,Revenue,Credit,true
+4120,Service Revenue,إيرادات الخدمات,Revenue,Credit,true
+4190,Sales Returns and Allowances,مردودات ومسموحات المبيعات,Contra-Revenue,Debit,true
+5000,Cost of Goods Sold,تكلفة البضاعة المباعة,COGS,Debit,false
+5110,Cost of Goods Sold,تكلفة المبيعات,COGS,Debit,true
+5120,Freight-In,مصروفات نقل المشتريات,COGS,Debit,true
+6000,Operating Expenses,المصروفات التشغيلية,Expense,Debit,false
+6110,Salaries and Wages Expense,مصروف الرواتب والأجور,Expense,Debit,true
+6120,Rent and Utilities Expense,مصروف الإيجار والمرافق,Expense,Debit,true
+6130,Marketing and Selling Expense,مصروفات التسويق والبيع,Expense,Debit,true
+6210,Depreciation Expense,مصروف الإهلاك,Expense,Debit,true
+6220,Bad Debts Expense,مصروف الديون المشكوك في تحصيلها,Expense,Debit,true
+8000,Other Income and Expenses,إيرادات ومصروفات أخرى وضرائب,Other,Debit,false
+8110,Realized FX Gain or Loss,فروق تقييم العملة المحققة,Other,Credit,true
+8120,Unrealized FX Gain or Loss,فروق تقييم العملة غير المحققة,Other,Credit,true
+8210,Interest Expense,مصروف الفوائد التمويلية,Other,Debit,true
+8910,Income Tax Expense,مصروف ضريبة الدخل,Other,Debit,true

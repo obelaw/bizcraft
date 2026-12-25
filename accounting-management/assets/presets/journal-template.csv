@@ -1,0 +1,6 @@
+entry_id,date,account_code,account_name,debit,credit,narration,doc_ref
+JV-0001,2026-01-05,1010,Cash and Banks,100000.00,0.00,Initial share capital injection,CAP-01
+JV-0001,2026-01-05,3010,Share Capital,0.00,100000.00,Initial share capital injection,CAP-01
+JV-0002,2026-01-10,1210,Merchandise Inventory,20000.00,0.00,Purchase inventory on credit,PO-101
+JV-0002,2026-01-10,1320,Input VAT Receivable,2800.00,0.00,Recoverable 14% input VAT on PO-101,PO-101
+JV-0002,2026-01-10,2010,Accounts Payable,0.00,22800.00,Vendor invoice payable,PO-101

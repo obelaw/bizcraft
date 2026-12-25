@@ -1,0 +1,6 @@
+account_code,account_name,debit,credit
+1000,Assets Header,500.00,0.00
+1010,Cash and Banks,5400.00,0.00
+2010,Accounts Payable,0.00,1400.00
+3010,Share Capital,0.00,4500.00
+4110,Sales Revenue,0.00,450.00

@@ -1,0 +1,6 @@
+entry_id,date,account_code,account_name,debit,credit,narration,doc_ref
+JV-100,2026-03-10,1110,Accounts Receivable,1140.00,0.00,Credit sale invoice INV-500,INV-500
+JV-100,2026-03-10,4110,Sales Revenue,0.00,1000.00,Net revenue on INV-500,INV-500
+JV-100,2026-03-10,2310,Output VAT Payable,0.00,140.00,Output VAT on INV-500,INV-500
+JV-101,2026-03-10,5110,Cost of Goods Sold,600.00,0.00,Perpetual COGS for INV-500,INV-500
+JV-101,2026-03-10,1210,Merchandise Inventory,0.00,600.00,Inventory relief for INV-500,INV-500
