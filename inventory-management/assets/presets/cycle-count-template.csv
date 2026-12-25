@@ -1,0 +1,3 @@
+sku,item_name,warehouse,lot_number,system_qty,counted_qty,unit_cost,variance_reason,counted_by,approved_by
+SKU-1001,Wireless Barcode Scanner,WH-CAIRO,LOT-26A,120,120,45.00,,Counter-Ali,
+SKU-1002,Thermal Label Roll 100x150,WH-CAIRO,LOT-26B,250,248,3.50,2 damaged rolls moved to scrap,Counter-Ali,OpsMgr-Hany

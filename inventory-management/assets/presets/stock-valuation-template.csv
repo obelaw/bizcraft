@@ -1,0 +1,4 @@
+sku,item_name,warehouse,lot_number,expiry_date,opening_qty,in_qty,out_qty,on_hand,reserved,available,unit_cost,total_value,nrv,reorder_point,days_since_last_move
+SKU-1001,Wireless Barcode Scanner,WH-CAIRO,LOT-26A,2028-12-31,100,50,30,120,20,100,45.00,5400.00,75.00,40,5
+SKU-1002,Thermal Label Roll 100x150,WH-CAIRO,LOT-26B,2027-06-30,500,200,450,250,50,200,3.50,875.00,6.00,150,2
+SKU-1003,Industrial Receipt Printer,WH-ALEX,LOT-26C,2029-01-01,20,10,5,25,5,20,180.00,4500.00,260.00,10,14

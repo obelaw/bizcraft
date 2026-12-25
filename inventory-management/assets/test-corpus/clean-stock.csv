@@ -1,0 +1,3 @@
+sku,item_name,warehouse,opening_qty,in_qty,out_qty,on_hand,reserved,available,unit_cost,total_value,nrv,reorder_point,days_since_last_move
+SKU-A1,Router Pro,WH-MAIN,50,30,20,60,10,50,100.00,6000.00,140.00,25,4
+SKU-B2,Patch Cable,WH-MAIN,200,100,50,250,0,250,5.00,1250.00,9.00,100,1
